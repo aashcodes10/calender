@@ -1,0 +1,70 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.flex{
+    display: flex;
+}
+.g-10{
+    gap: 10px;
+}
+img{
+    width: 35px;
+    height: 35px;
+}
+li{
+    list-style: none;
+    letter-spacing: 1px;
+}
+section{
+    display: grid;
+}
+.container{
+    width: 400px;
+    border: 2px solid gray;
+    height: 320px;
+    border-radius: 25px;
+    margin:100px auto;
+    background-color: rgb(180, 237, 247);
+    padding: 10px 15px;
+    display: grid;
+    align-content: center;
+    justify-content: center;
+    box-shadow: 4px 4px 8px gray,
+    -2px -2px 3px gray;
+}
+header{
+    justify-content: space-between;
+    margin: 8px 20px;
+    align-items: center;
+}
+header span{
+    font-size: 1.7rem;
+    font-weight: 500;
+}
+.grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+}
+.dates li{
+    width: 30px;
+    height: 27px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3.5px;
+    border-radius: 50%;
+    cursor: pointer;
+
+}
+.dates li:hover{
+    background-color: rgb(167, 201, 211);
+}
+.active{
+    background-color: rgb(2, 134, 134);
+    color: white;
+}
+.notactive{
+    color: gray;
+}
